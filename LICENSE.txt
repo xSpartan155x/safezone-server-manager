@@ -1,0 +1,22 @@
+Safezone - Licenza d'uso / Licence
+Copyright (c) 2026 xSpartan155x
+
+ITALIANO
+1. Puoi usare Safezone gratis, per qualsiasi scopo lecito, su quanti computer vuoi.
+2. Puoi condividere il collegamento alla pagina ufficiale. Non puoi vendere Safezone, distribuirne copie modificate o presentarlo come tuo.
+3. Non puoi decompilarlo o ricavarne il codice, salvo i casi in cui la legge lo consente comunque.
+4. Le donazioni sono volontarie: non sono un acquisto e non danno diritto a funzioni o assistenza.
+5. Il programma e' fornito "cosi' com'e'", senza garanzie. Nei limiti consentiti dalla legge, l'autore non risponde di danni o perdite di dati legati all'uso. Restano salvi i casi di dolo e colpa grave e i diritti che la legge riconosce ai consumatori.
+6. Per il gioco, il server del gioco, le mod e gli altri servizi valgono le condizioni dei rispettivi proprietari, che accetti tu direttamente.
+7. Safezone e' un progetto indipendente, non affiliato ne' approvato da Smartly Dressed Games. Unturned è un marchio di Smartly Dressed Games.
+8. Le librerie di terzi incluse mantengono la loro licenza: elenco in "licenze.txt", raggiungibile dalle Opzioni. Le foto sono elencate in PHOTOS.md.
+
+ENGLISH
+1. You may use Safezone free of charge, for any lawful purpose, on as many computers as you like.
+2. You may share the link to the official page. You may not sell Safezone, distribute modified copies or present it as your own.
+3. You may not decompile it or derive its source code, except where the law allows it regardless.
+4. Donations are voluntary: they are not a purchase and give no right to features or support.
+5. The program is provided "as is", without warranty. To the extent allowed by law, the author is not liable for damage or data loss related to its use. This does not limit liability for wilful misconduct or gross negligence, or rights granted to consumers by law.
+6. The game, the game server, mods and other services are subject to their owners' terms, which you accept directly.
+7. Safezone is an independent project, not affiliated with or endorsed by Smartly Dressed Games. Unturned is a trademark of Smartly Dressed Games.
+8. Included third-party libraries keep their own licence: see "licenze.txt", linked from the Options page. Photos are listed in PHOTOS.md.
