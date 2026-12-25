@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xspartan155x.github.io/safezone-server-manager/sitemap.xml
